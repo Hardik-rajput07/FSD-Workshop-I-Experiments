@@ -11,7 +11,7 @@ To build a student management system using MongoDB, Express, React and Node.js, 
 5. Open http://localhost:3000
 
 ## Live Link
-(add after deployment)
+https://fsd-student-system.onrender.com/
 
 ## Result
-(write after testing)
+Students were added, listed, edited and deleted, and the app was deployed on Render.
